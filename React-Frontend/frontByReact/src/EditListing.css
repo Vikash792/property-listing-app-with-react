@@ -1,0 +1,33 @@
+h2,
+h3 {
+    text-align: center;
+}
+
+.TextField {
+    margin: 10px;
+}
+
+.EditForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.FormLocation {
+    display: flex;
+
+}
+
+.FormLocation>.TextField {
+    margin-right: 5px;
+}
+
+@media (max-width : 650px) {
+    .FormLocation {
+        flex-wrap: wrap;
+    }
+
+    .EditForm{
+       
+    }
+}

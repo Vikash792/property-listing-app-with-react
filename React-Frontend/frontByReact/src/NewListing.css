@@ -1,0 +1,53 @@
+.ListingForm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.place{
+    display: flex;
+}
+
+.ListingForm input,textarea {
+    width: 200px;
+}
+div>.locations{
+    width: 95px;
+    margin-right: 5px;
+}
+
+@keyframes h2 {
+    0%{
+        font-size: small; 
+        color: red;
+       
+    }
+    50%{
+      font-size: larger;
+        color: green;
+        transform: translateX(100px);
+    }
+    100%{
+        font-size: small;
+        color: blue;
+      transform: translateX(-100px);
+    }
+    0%{
+        font-size: small; 
+        color: red;
+       
+    }
+}
+h2:active{
+    animation-name: h2;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+   animation-iteration-count: infinite;
+   transition: all 1s ease-in-out;
+   /* transform :  translate(100px,100px); */
+   
+}
+
+.ListingForm>div{
+    height: 50px;
+}

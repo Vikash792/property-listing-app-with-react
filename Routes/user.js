@@ -3,7 +3,7 @@ const router = express.Router();
 const asyncWrap = require('../utils/asyncWrap.js');
 const passport = require("passport");
 const {saveRedirectUrl} =  require('../middleware.js');
-const{signupForm,signupUser,loginForm,loginUser,logoutUser} = require("../controllers/user.js")
+const{signupForm,signupUser,loginForm,loginUser,logoutUser,senduser} = require("../controllers/user.js")
 
 router.route("/signup")
  .get(signupForm)
@@ -17,7 +17,11 @@ router.route("/login")
      failureFlash: true
     }),
    asyncWrap(loginUser)
-)
+  )
+   //to send user at react
+   router.route("/senduser")
+    .get(asyncWrap(senduser))
+
 
 router.get("/logout",logoutUser)
 

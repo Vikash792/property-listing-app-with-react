@@ -22,6 +22,7 @@ module.exports.signupUser = async(req,res) =>{
       })
      }
       catch(err)  {
+        console.log(err)
         req.flash("error",err.message);
         res.redirect("/signup")
      }
@@ -32,6 +33,8 @@ module.exports.loginForm = async(req,res) =>{
 }
 
 module.exports.loginUser = async(req,res) =>{
+    console.log("Logged in")
+    console.log(req.user);
         req.flash("success","Welcome Back to WanderLust");
         let redirectUrl = res.locals.redirectUrl || "/alllisting" ;
         res.redirect(`${redirectUrl}`);
@@ -45,4 +48,11 @@ module.exports.logoutUser = (req,res,next) =>{
         req.flash("success","logged you out!");
         res.redirect("/alllisting");
     })
+}
+
+module.exports.senduser = async(req,res,next) =>{
+  if(!req.user){
+    console.log("no user here")
+  }
+    res.json(req.user);
 }

@@ -1,0 +1,13 @@
+.Router{
+    display : flex;
+    flex-direction: row;
+    background-color: rgb(122, 33, 70);
+}
+.Router  li{
+   list-style-type: none;
+    padding: 20px;
+   
+}
+.red{
+   background-color: rgb(165, 75, 45);
+}
